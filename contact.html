@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Creepypastas</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">👻 CREEPYPASTAS</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="stories.html">Historias</a></li>
+                    <li><a href="about.html">Acerca de</a></li>
+                    <li><a href="contact.html">Contacto</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <h1>Contacto</h1>
+                <p>Comparte tus propias historias o sugerencias con nosotros</p>
+            </div>
+        </section>
+
+        <div class="container">
+            <section style="max-width: 800px; margin: 3rem auto;">
+                <h2 style="text-align: center; color: var(--accent-red); margin-bottom: 2rem;">Ponte en Contacto</h2>
+                
+                <form class="contact-form">
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Teléfono (Opcional)</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+56 9 1234 5678">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="subject">Asunto</label>
+                        <input type="text" id="subject" name="subject" required placeholder="¿Sobre qué quieres escribir?">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Mensaje</label>
+                        <textarea id="message" name="message" required placeholder="Cuéntanos tu historia o sugerencia..."></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="category">Categoría</label>
+                        <select id="category" name="category" style="padding: 0.8rem; background-color: var(--primary-dark); border: 2px solid var(--border-color); color: var(--text-light); border-radius: 5px; font-family: inherit; width: 100%; cursor: pointer;">
+                            <option value="">Selecciona una categoría</option>
+                            <option value="sugerencia">Sugerencia de Historia</option>
+                            <option value="autoria">Quiero Publicar mi Historia</option>
+                            <option value="contacto">Contacto General</option>
+                            <option value="reporte">Reportar Contenido</option>
+                        </select>
+                    </div>
+
+                    <button type="submit" class="btn-primary" style="width: 100%; padding: 1rem; font-size: 1.1rem;">
+                        Enviar Mensaje
+                    </button>
+                </form>
+
+                <div style="margin-top: 4rem; padding-top: 2rem; border-top: 2px solid var(--border-color);">
+                    <h3 style="color: var(--accent-red); margin-bottom: 1.5rem;">Otras Formas de Contactarnos</h3>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                        <div style="padding: 1.5rem; background-color: var(--secondary-dark); border-radius: 5px; border-left: 3px solid var(--accent-red);">
+                            <h4 style="color: var(--accent-red); margin-bottom: 0.5rem;">📧 Email</h4>
+                            <p style="color: var(--text-muted);">contacto@creepypastas.com</p>
+                        </div>
+
+                        <div style="padding: 1.5rem; background-color: var(--secondary-dark); border-radius: 5px; border-left: 3px solid var(--accent-red);">
+                            <h4 style="color: var(--accent-red); margin-bottom: 0.5rem;">🐦 Twitter</h4>
+                            <p style="color: var(--text-muted);">@CreepyPastasES</p>
+                        </div>
+
+                        <div style="padding: 1.5rem; background-color: var(--secondary-dark); border-radius: 5px; border-left: 3px solid var(--accent-red);">
+                            <h4 style="color: var(--accent-red); margin-bottom: 0.5rem;">💬 Discord</h4>
+                            <p style="color: var(--text-muted);">Únete a nuestro servidor</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Creepypastas. Todas las historias son ficción. | <a href="#">Política de Privacidad</a> | <a href="#">Términos de Servicio</a></p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
